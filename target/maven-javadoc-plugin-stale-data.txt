@@ -1,0 +1,65 @@
+@options
+@packages
+@argfile
+-classpath
+'C:/Users/ferro/.m2/repository/javax/servlet/javax.servlet-api/4.0.1/javax.servlet-api-4.0.1.jar;C:/Users/ferro/.m2/repository/javax/servlet/jsp/javax.servlet.jsp-api/2.3.3/javax.servlet.jsp-api-2.3.3.jar;C:/Users/ferro/.m2/repository/javax/servlet/jstl/1.2/jstl-1.2.jar;C:/Users/ferro/.m2/repository/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar;C:/Users/ferro/.m2/repository/com/google/protobuf/protobuf-java/3.21.9/protobuf-java-3.21.9.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'11'
+-sourcepath
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'c:/Users/ferro/ConsultaDirectoresCine/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'ConsultaDirectoresCine 1.0.0 API'
+-linkoffline
+'https://docs.oracle.com/en/java/javase/11/docs/api' 'c:/Users/ferro/ConsultaDirectoresCine/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'ConsultaDirectoresCine 1.0.0 API'
+com.filmografia.controller
+com.filmografia.dao
+com.filmografia.model
+com.filmografia.util
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/controller/ConsultaServlet.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/controller/FinalizarServlet.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/controller/LoginServlet.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/controller/LogoutServlet.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/controller/MantenimientoServlet.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/controller/RegistroServlet.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/dao/PeliculaDAO.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/dao/UsuarioDAO.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/model/Pelicula.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/model/Usuario.java'
+'c:/Users/ferro/ConsultaDirectoresCine/src/main/java/com/filmografia/util/Conexion.java'
+C:\Users\ferro\.m2\repository\javax\servlet\javax.servlet-api\4.0.1\javax.servlet-api-4.0.1.jar = 1777574754613
+C:\Users\ferro\.m2\repository\javax\servlet\jsp\javax.servlet.jsp-api\2.3.3\javax.servlet.jsp-api-2.3.3.jar = 1777574754675
+C:\Users\ferro\.m2\repository\javax\servlet\jstl\1.2\jstl-1.2.jar = 1764561883658
+C:\Users\ferro\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar = 1777560399228
+C:\Users\ferro\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar = 1777574754677
+c:\Users\ferro\ConsultaDirectoresCine\src\main\java = 1777574302339
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\allclasses-index.html = 1777574759412
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\allpackages-index.html = 1777574759414
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\element-list = 1777574759290
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\help-doc.html = 1777574759448
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\index-all.html = 1777574759434
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\index.html = 1777574759390
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\member-search-index.js = 1777574759418
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\module-search-index.js = 1777574759415
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\overview-summary.html = 1777574759438
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\overview-tree.html = 1777574759386
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\package-search-index.js = 1777574759416
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\search.html = 1777574759437
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\serialized-form.html = 1777574759336
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\tag-search-index.js = 1777574759420
+c:\Users\ferro\ConsultaDirectoresCine\target\site\apidocs\type-search-index.js = 1777574759417
